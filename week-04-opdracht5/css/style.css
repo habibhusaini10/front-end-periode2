@@ -1,0 +1,76 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background-color:#06245d;
+
+    background-image:
+        radial-gradient(circle,
+            rgba(35,90,180,0.35) 0%,
+            rgba(35,90,180,0.35) 28%,
+            rgba(20,70,150,0.20) 29%,
+            rgba(20,70,150,0.20) 48%,
+            rgba(10,50,120,0.12) 49%,
+            rgba(10,50,120,0.12) 68%,
+            rgba(6,36,93,0) 69%);
+            
+    background-repeat:no-repeat;
+    background-position:center center;
+    background-size:1200px 1200px;
+}
+
+.page-wrapper{
+    position:relative;
+    min-height:1700px;
+}
+
+.bubble{
+    width:200px;
+    min-height:140px;
+}
+
+.bubble-one{
+    position:absolute;
+    top:30px;
+    left:25px;
+}
+
+.bubble-container{
+    position:relative;
+
+    width:820px;
+    height:1500px;
+
+    margin-left:400px;
+    margin-top:20px;
+
+    border:1px solid rgb(180,0,180);
+}
+
+.counter-bubble{
+    position:absolute;
+    top:20px;
+    left:300px;
+}
+
+.counter{
+    position:absolute;
+    top:-12px;
+    right:-12px;
+}
+
+.sticky-bubble{
+    margin-left:160px;
+    margin-top:220px;
+}
+
+.moved-right{
+    position:absolute;
+    top:520px;
+    left:410px;
+}
+
+.bottom-right{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+}

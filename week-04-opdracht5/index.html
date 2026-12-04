@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bubbles</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <!-- Bubble 1 -->
+    <div class="bg-light rounded shadow p-4 fw-bold bubble bubble-one">
+        I scroll with the page!
+    </div>
+
+    <!-- Container -->
+    <div class="bubble-container">
+
+        <!-- Bubble 2 -->
+        <div class="bg-light rounded shadow p-4 fw-bold position-relative bubble counter-bubble">
+            I have a little counter at the top right.
+
+            <span class="badge rounded-pill text-bg-danger counter">
+                12
+            </span>
+        </div>
+
+        <!-- Bubble 4 -->
+        <div class="bg-light rounded shadow p-4 fw-bold bubble sticky-top sticky-bubble">
+            I scroll with the page when I reach the top.
+        </div>
+
+        <!-- Bubble 5 -->
+        <div class="bg-light rounded shadow p-4 fw-bold bubble moved-right">
+            I am a little to the right.
+        </div>
+
+        <!-- Bubble 3 -->
+        <div class="bg-light rounded shadow p-4 fw-bold bubble bottom-right">
+            I am positioned bottom right of the container.
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+let pos = 0;
+
+function autoScroll() {
+    const maxScroll =
+        document.documentElement.scrollHeight -
+        window.innerHeight;
+
+    pos += 5;
+
+    if (pos >= maxScroll) {
+        pos = 0;
+    }
+
+    window.scrollTo({
+        top: pos,
+        left: 0,
+        behavior: "auto"
+    });
+}
+
+setInterval(autoScroll, 100);
+</script>
+
+</body>
+</html>

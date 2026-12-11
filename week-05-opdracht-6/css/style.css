@@ -77,7 +77,7 @@ body{
 
     .product {
         grid-template-columns:
-         repeat(1fr 1fr);
+         repeat(2fr 1fr);
     }
 }
     /* Desktop */
